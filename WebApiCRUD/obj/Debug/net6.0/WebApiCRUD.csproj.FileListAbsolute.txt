@@ -69,3 +69,4 @@
 /Users/gauravkumar/Documents/Programentor/57 api crud/WebApiCRUD/obj/Debug/net6.0/WebApiCRUD.pdb
 /Users/gauravkumar/Documents/Programentor/57 api crud/WebApiCRUD/obj/Debug/net6.0/WebApiCRUD.genruntimeconfig.cache
 /Users/gauravkumar/Documents/Programentor/57 api crud/WebApiCRUD/obj/Debug/net6.0/ref/WebApiCRUD.dll
+/Users/gauravkumar/Documents/Programentor/57 api crud/WebApiCRUD/obj/Debug/net6.0/WebApiCRUD.sourcelink.json
